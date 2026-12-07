@@ -103,4 +103,4 @@ python src/download.py && python src/clean.py && python src/features.py && pytho
 
 ---
 
-*Built by Sai Patel as part of a research internship application (NYU Center for Data Science research fair, project: "Joint Estimation of Mesoscale Temperature, Power Demand, and Price Volatility").*
+*Built by Sai Patel as part of my ongoing research.*
