@@ -103,4 +103,4 @@ python src/download.py && python src/clean.py && python src/features.py && pytho
 
 ---
 
-*Built by Sai Patel as part of my ongoing research.*
+*Part of my ongoing research.*
