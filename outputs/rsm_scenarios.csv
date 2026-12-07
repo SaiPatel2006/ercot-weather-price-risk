@@ -1,0 +1,37 @@
+response,zone,scenario,temp_f,load_pct,predicted,ci_low,ci_high,actual_mean,n_days
+spread,Houston,cold (coldest 5% of days),42.903,0.61,43.33,13.45,73.21,41.607,19
+spread,Houston,mild (60-70 °F),65.073,0.567,-0.848,-3.975,2.279,0.245,59
+spread,Houston,hot (hottest 5% of days),87.89,0.951,1.639,-5.57,8.848,-1.175,19
+spread,North,cold (coldest 5% of days),34.512,0.715,47.788,13.899,81.677,37.151,19
+spread,North,mild (60-70 °F),65.68,0.519,4.02,-0.02,8.06,-0.791,65
+spread,North,hot (hottest 5% of days),93.96,0.957,3.546,-6.773,13.864,-0.719,19
+spread,South,cold (coldest 5% of days),42.955,0.689,18.756,1.899,35.614,26.485,19
+spread,South,mild (60-70 °F),65.455,0.574,1.731,-1.24,4.701,-0.285,78
+spread,South,hot (hottest 5% of days),87.964,0.962,1.217,-8.724,11.158,-7.815,19
+spread,West,cold (coldest 5% of days),33.74,0.821,45.951,16.049,75.853,42.421,19
+spread,West,mild (60-70 °F),65.326,0.838,-4.809,-10.191,0.572,-0.284,65
+spread,West,hot (hottest 5% of days),89.664,0.964,18.514,4.305,32.723,-1.213,19
+spread_vol,Houston,cold (coldest 5% of days),42.903,0.61,2.93,2.659,3.201,3.045,19
+spread_vol,Houston,mild (60-70 °F),65.073,0.567,2.026,1.857,2.195,2.011,59
+spread_vol,Houston,hot (hottest 5% of days),87.89,0.951,2.185,1.684,2.687,2.615,19
+spread_vol,North,cold (coldest 5% of days),34.512,0.715,3.405,3.143,3.667,3.736,19
+spread_vol,North,mild (60-70 °F),65.68,0.519,2.088,1.916,2.259,2.164,65
+spread_vol,North,hot (hottest 5% of days),93.96,0.957,2.63,2.236,3.024,2.992,19
+spread_vol,South,cold (coldest 5% of days),42.955,0.689,3.061,2.656,3.466,3.254,19
+spread_vol,South,mild (60-70 °F),65.455,0.574,2.015,1.858,2.172,2.033,78
+spread_vol,South,hot (hottest 5% of days),87.964,0.962,2.254,1.827,2.68,2.743,19
+spread_vol,West,cold (coldest 5% of days),33.74,0.821,3.416,3.048,3.784,3.658,19
+spread_vol,West,mild (60-70 °F),65.326,0.838,2.4,2.258,2.543,2.525,65
+spread_vol,West,hot (hottest 5% of days),89.664,0.964,2.526,2.276,2.777,2.752,19
+imhr_da,Houston,cold (coldest 5% of days),42.903,0.61,8.539,6.837,10.242,8.554,19
+imhr_da,Houston,mild (60-70 °F),65.073,0.567,7.906,7.07,8.743,7.758,59
+imhr_da,Houston,hot (hottest 5% of days),87.89,0.951,13.049,11.715,14.383,13.63,19
+imhr_da,North,cold (coldest 5% of days),34.512,0.715,9.786,8.139,11.433,10.253,19
+imhr_da,North,mild (60-70 °F),65.68,0.519,8.143,7.151,9.136,8.02,65
+imhr_da,North,hot (hottest 5% of days),93.96,0.957,13.387,11.94,14.834,14.184,19
+imhr_da,South,cold (coldest 5% of days),42.955,0.689,8.776,6.421,11.131,8.734,19
+imhr_da,South,mild (60-70 °F),65.455,0.574,7.978,7.019,8.937,7.807,78
+imhr_da,South,hot (hottest 5% of days),87.964,0.962,12.69,11.178,14.202,12.993,19
+imhr_da,West,cold (coldest 5% of days),33.74,0.821,11.073,9.069,13.077,12.385,19
+imhr_da,West,mild (60-70 °F),65.326,0.838,8.986,7.689,10.283,9.676,65
+imhr_da,West,hot (hottest 5% of days),89.664,0.964,12.186,10.433,13.938,13.2,19

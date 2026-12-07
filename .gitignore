@@ -1,0 +1,16 @@
+# Secrets and local environment
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# Raw and large data (re-download with src/download.py)
+data/raw/
+data/processed/*
+!data/processed/daily_features.csv
+!data/processed/daily_features.parquet
+
+# Working notes and report drafts
+WALKTHROUGH.md
+report/*
+!report/Sai_Patel_ERCOT_Report.pdf

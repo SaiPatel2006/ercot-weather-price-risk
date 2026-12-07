@@ -1,0 +1,13 @@
+response,zone,surface,stat_temp_f,stat_load_pct,inside_data_outline,days_nearby,eig_small,eig_big,eig_ratio
+spread,Houston,saddle,103.659,1.063,False,0,1.573,246.078,0.006
+spread_vol,Houston,saddle,74.194,0.646,True,62,0.417,2.63,0.159
+imhr_da,Houston,saddle,108.47,1.028,False,0,0.983,2.897,0.339
+spread,North,minimum,61.053,0.669,True,0,11.32,160.831,0.07
+spread_vol,North,minimum,61.562,0.584,True,6,0.188,2.216,0.085
+imhr_da,North,minimum,26.226,-0.284,False,0,0.2,6.639,0.03
+spread,South,minimum,58.955,0.65,True,0,5.631,119.704,0.047
+spread_vol,South,saddle,74.484,0.856,True,5,0.089,1.583,0.056
+imhr_da,South,saddle,54.372,0.735,True,0,1.868,4.905,0.381
+spread,West,saddle,75.521,0.85,True,55,84.721,102.702,0.825
+spread_vol,West,saddle,75.173,0.873,True,66,1.001,1.219,0.821
+imhr_da,West,saddle,49.809,0.868,True,26,2.631,10.141,0.259

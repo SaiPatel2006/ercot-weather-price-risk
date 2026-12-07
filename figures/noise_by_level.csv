@@ -1,0 +1,5 @@
+location,hourly_std,daily_std,peak_std,hourly_IQR,daily_IQR,peak_IQR
+LZ_HOUSTON,47.49,32.21,24.17,9.25,8.22,10.54
+LZ_NORTH,56.31,37.54,33.34,9.62,8.07,10.38
+LZ_SOUTH,44.66,28.79,28.98,9.73,7.47,10.02
+LZ_WEST,57.1,39.36,31.53,13.49,11.45,11.56

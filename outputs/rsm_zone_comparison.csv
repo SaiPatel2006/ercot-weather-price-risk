@@ -1,0 +1,13 @@
+response,zone,r2,r2_winsorized,r2_no_cold_snap,second_order_wald_p,surface,pred_cold,pred_mild,pred_hot
+spread,Houston,0.511,0.026,0.011,0.002,saddle,43.33,-0.848,1.639
+spread,North,0.405,0.013,0.05,0.006,minimum,47.788,4.02,3.546
+spread,South,0.422,0.029,0.016,0.0,minimum,18.756,1.731,1.217
+spread,West,0.476,0.011,0.061,0.001,saddle,45.951,-4.809,18.514
+spread_vol,Houston,0.218,0.166,0.05,0.0,saddle,2.93,2.026,2.185
+spread_vol,North,0.263,0.238,0.13,0.0,minimum,3.405,2.088,2.63
+spread_vol,South,0.173,0.151,0.038,0.0,saddle,3.061,2.015,2.254
+spread_vol,West,0.211,0.165,0.046,0.0,saddle,3.416,2.4,2.526
+imhr_da,Houston,0.313,0.393,0.314,0.164,saddle,8.539,7.906,13.049
+imhr_da,North,0.228,0.28,0.218,0.151,minimum,9.786,8.143,13.387
+imhr_da,South,0.205,0.242,0.207,0.583,saddle,8.776,7.978,12.69
+imhr_da,West,0.085,0.104,0.081,0.05,saddle,11.073,8.986,12.186

@@ -1,0 +1,12 @@
+gridstatusio
+python-dotenv
+requests
+pandas
+numpy
+pyarrow
+python-calamine
+pytz
+statsmodels
+scipy
+scikit-learn
+matplotlib

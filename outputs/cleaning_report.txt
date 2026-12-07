@@ -1,0 +1,11 @@
+[DA] 35,040 zone-hours; dropped 0 duplicates.
+[RT] dropped 0 duplicates; averaged 140,144 15-min prices to 35,040 zone-hours.
+[RT] 16 zone-hours built from <4 intervals (averaged what exists): 2026-01-08 15:00, 2026-06-04 15:00, 2026-07-09 15:00, 2026-08-27 10:00
+[Load] 8 weather zones sum to ERCOT total within 0.0 MW (max gap).
+[Load] mapped 8 weather zones -> 4 load zones; 0 zero/negative values.
+[Temp] dropped 0 duplicates; 0 readings outside -20..125 F; range 4.1 to 109.8 F.
+[Gas] 257 trading days -> 365 operating days; 118 weekend/holiday days filled with the last traded price; range $2.54-$30.72/MMBtu.
+[Time] 8,760 hours expected and present; DST days handled via UTC: 2025-11-02 = 25 h, 2026-03-08 = 23 h
+[Join] 35,040 rows (= 8,760 hours x 4 zones); no missing values.
+[Spikes] da_price: 668 negative hours, 42 hours > $1,000, min $-19.69, max $2,032.11. Kept (real market outcomes).
+[Spikes] rt_price: 1463 negative hours, 7 hours > $1,000, min $-34.10, max $1,392.33. Kept (real market outcomes).

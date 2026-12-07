@@ -1,0 +1,384 @@
+
+==========================================================================================
+spread | Houston | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.511
+Model:                            OLS   Adj. R-squared:                  0.504
+Method:                 Least Squares   F-statistic:                     3.609
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):            0.00338
+Time:                        15:56:24   Log-Likelihood:                -1654.4
+No. Observations:                 365   AIC:                             3321.
+Df Residuals:                     359   BIC:                             3344.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept     21.7824     10.112      2.154      0.031       1.964      41.601
+T           -130.0520     33.593     -3.871      0.000    -195.892     -64.212
+L            110.5263     26.913      4.107      0.000      57.777     163.276
+I(T ** 2)    150.5748     47.916      3.143      0.002      56.662     244.488
+I(L ** 2)     93.9294     25.663      3.660      0.000      43.632     144.227
+T:L         -241.0856     64.982     -3.710      0.000    -368.448    -113.723
+==============================================================================
+Omnibus:                      144.127   Durbin-Watson:                   1.529
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            24245.927
+Skew:                          -0.353   Prob(JB):                         0.00
+Kurtosis:                      42.922   Cond. No.                         28.1
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+spread | North | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.405
+Model:                            OLS   Adj. R-squared:                  0.397
+Method:                 Least Squares   F-statistic:                     2.621
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):             0.0241
+Time:                        15:56:24   Log-Likelihood:                -1745.7
+No. Observations:                 365   AIC:                             3503.
+Df Residuals:                     359   BIC:                             3527.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept    -15.0887     17.096     -0.883      0.377     -48.596      18.419
+T            -47.5030     16.372     -2.901      0.004     -79.591     -15.415
+L             31.2514     21.518      1.452      0.146     -10.923      73.426
+I(T ** 2)    121.3661     61.251      1.981      0.048       1.317     241.415
+I(L ** 2)     50.7849     14.402      3.526      0.000      22.557      79.013
+T:L         -131.8031     39.088     -3.372      0.001    -208.414     -55.192
+==============================================================================
+Omnibus:                      256.235   Durbin-Watson:                   1.577
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            40495.722
+Skew:                           1.917   Prob(JB):                         0.00
+Kurtosis:                      54.459   Cond. No.                         25.9
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+spread | South | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.422
+Model:                            OLS   Adj. R-squared:                  0.414
+Method:                 Least Squares   F-statistic:                     4.831
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           0.000274
+Time:                        15:56:24   Log-Likelihood:                -1643.7
+No. Observations:                 365   AIC:                             3299.
+Df Residuals:                     359   BIC:                             3323.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept     -6.4031     16.497     -0.388      0.698     -38.737      25.931
+T            -39.5932     11.019     -3.593      0.000     -61.189     -17.997
+L             32.6779     20.003      1.634      0.102      -6.527      71.883
+I(T ** 2)     80.9718     42.194      1.919      0.055      -1.727     163.671
+I(L ** 2)     44.3635     10.606      4.183      0.000      23.577      65.150
+T:L         -108.0397     24.064     -4.490      0.000    -155.204     -60.876
+==============================================================================
+Omnibus:                      169.549   Durbin-Watson:                   1.980
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            29384.956
+Skew:                           0.751   Prob(JB):                         0.00
+Kurtosis:                      46.931   Cond. No.                         22.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+spread | West | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.476
+Model:                            OLS   Adj. R-squared:                  0.469
+Method:                 Least Squares   F-statistic:                     3.488
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):            0.00431
+Time:                        15:56:24   Log-Likelihood:                -1740.0
+No. Observations:                 365   AIC:                             3492.
+Df Residuals:                     359   BIC:                             3515.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept     12.3865      5.834      2.123      0.034       0.952      23.821
+T            -53.1114     21.075     -2.520      0.012     -94.418     -11.805
+L            -85.3071     22.818     -3.739      0.000    -130.030     -40.585
+I(T ** 2)     22.2491     17.190      1.294      0.196     -11.443      55.942
+I(L ** 2)    -40.2303     53.395     -0.753      0.451    -144.883      64.422
+T:L          176.7021     93.938      1.881      0.060      -7.414     360.818
+==============================================================================
+Omnibus:                      145.113   Durbin-Watson:                   1.427
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            14052.584
+Skew:                           0.606   Prob(JB):                         0.00
+Kurtosis:                      33.373   Cond. No.                         41.6
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+spread_vol | Houston | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.218
+Model:                            OLS   Adj. R-squared:                  0.207
+Method:                 Least Squares   F-statistic:                     36.71
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           2.34e-30
+Time:                        15:56:24   Log-Likelihood:                -366.82
+No. Observations:                 365   AIC:                             745.6
+Df Residuals:                     359   BIC:                             769.0
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      3.0199      0.409      7.387      0.000       2.219       3.821
+T             -2.2112      0.422     -5.244      0.000      -3.038      -1.385
+L              2.1816      0.662      3.297      0.001       0.885       3.479
+I(T ** 2)      1.1628      0.672      1.730      0.084      -0.154       2.480
+I(L ** 2)      1.0501      0.354      2.966      0.003       0.356       1.744
+T:L           -3.0456      0.656     -4.645      0.000      -4.331      -1.761
+==============================================================================
+Omnibus:                       62.033   Durbin-Watson:                   1.352
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              111.971
+Skew:                           0.956   Prob(JB):                     4.85e-25
+Kurtosis:                       4.926   Cond. No.                         28.1
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+spread_vol | North | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.263
+Model:                            OLS   Adj. R-squared:                  0.253
+Method:                 Least Squares   F-statistic:                     37.97
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           3.03e-31
+Time:                        15:56:24   Log-Likelihood:                -394.85
+No. Observations:                 365   AIC:                             801.7
+Df Residuals:                     359   BIC:                             825.1
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      2.2086      0.233      9.494      0.000       1.753       2.665
+T             -1.0752      0.140     -7.660      0.000      -1.350      -0.800
+L              0.5676      0.404      1.403      0.161      -0.225       1.360
+I(T ** 2)      1.9679      0.797      2.468      0.014       0.405       3.531
+I(L ** 2)      0.4351      0.265      1.640      0.101      -0.085       0.955
+T:L           -1.3279      0.353     -3.766      0.000      -2.019      -0.637
+==============================================================================
+Omnibus:                       72.904   Durbin-Watson:                   1.285
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              142.237
+Skew:                           1.072   Prob(JB):                     1.30e-31
+Kurtosis:                       5.182   Cond. No.                         25.9
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+spread_vol | South | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.173
+Model:                            OLS   Adj. R-squared:                  0.162
+Method:                 Least Squares   F-statistic:                     115.4
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           1.68e-72
+Time:                        15:56:24   Log-Likelihood:                -409.81
+No. Observations:                 365   AIC:                             831.6
+Df Residuals:                     359   BIC:                             855.0
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      2.3030      0.281      8.200      0.000       1.753       2.853
+T             -1.0546      0.163     -6.453      0.000      -1.375      -0.734
+L              0.4043      0.441      0.916      0.359      -0.460       1.269
+I(T ** 2)      1.4566      0.752      1.936      0.053      -0.018       2.931
+I(L ** 2)      0.0372      0.292      0.128      0.898      -0.534       0.609
+T:L           -0.8834      0.372     -2.378      0.017      -1.612      -0.155
+==============================================================================
+Omnibus:                       79.011   Durbin-Watson:                   1.270
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              150.142
+Skew:                           1.173   Prob(JB):                     2.50e-33
+Kurtosis:                       5.090   Cond. No.                         22.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+spread_vol | West | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.211
+Model:                            OLS   Adj. R-squared:                  0.200
+Method:                 Least Squares   F-statistic:                     19.52
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           3.31e-17
+Time:                        15:56:24   Log-Likelihood:                -369.13
+No. Observations:                 365   AIC:                             750.3
+Df Residuals:                     359   BIC:                             773.6
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      2.6883      0.098     27.361      0.000       2.496       2.881
+T             -1.1131      0.246     -4.530      0.000      -1.595      -0.631
+L             -0.5431      0.215     -2.528      0.011      -0.964      -0.122
+I(T ** 2)      0.5419      0.469      1.155      0.248      -0.377       1.461
+I(L ** 2)     -0.7598      0.795     -0.955      0.339      -2.319       0.799
+T:L            1.7974      0.990      1.816      0.069      -0.143       3.738
+==============================================================================
+Omnibus:                       46.315   Durbin-Watson:                   1.287
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               70.342
+Skew:                           0.809   Prob(JB):                     5.31e-16
+Kurtosis:                       4.416   Cond. No.                         41.6
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+imhr_da | Houston | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.313
+Model:                            OLS   Adj. R-squared:                  0.303
+Method:                 Least Squares   F-statistic:                     16.71
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           7.55e-15
+Time:                        15:56:24   Log-Likelihood:                -945.08
+No. Observations:                 365   AIC:                             1902.
+Df Residuals:                     359   BIC:                             1926.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept     11.0378      1.169      9.441      0.000       8.746      13.329
+T             -1.0968      1.784     -0.615      0.539      -4.594       2.401
+L              5.1394      2.397      2.144      0.032       0.441       9.838
+I(T ** 2)      1.6173      2.260      0.716      0.474      -2.813       6.047
+I(L ** 2)      0.2968      2.327      0.128      0.898      -4.263       4.857
+T:L           -3.6477      3.493     -1.044      0.296     -10.495       3.199
+==============================================================================
+Omnibus:                      327.540   Durbin-Watson:                   0.974
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            13104.785
+Skew:                           3.529   Prob(JB):                         0.00
+Kurtosis:                      31.493   Cond. No.                         28.1
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+imhr_da | North | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.228
+Model:                            OLS   Adj. R-squared:                  0.217
+Method:                 Least Squares   F-statistic:                     13.71
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           2.93e-12
+Time:                        15:56:24   Log-Likelihood:                -993.95
+No. Observations:                 365   AIC:                             2000.
+Df Residuals:                     359   BIC:                             2023.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      8.1188      1.623      5.004      0.000       4.939      11.299
+T              0.5022      0.900      0.558      0.577      -1.262       2.266
+L              1.3901      2.578      0.539      0.590      -3.663       6.443
+I(T ** 2)      6.3702      4.851      1.313      0.189      -3.137      15.878
+I(L ** 2)      0.4680      1.590      0.294      0.768      -2.648       3.584
+T:L           -2.5744      1.825     -1.410      0.158      -6.152       1.003
+==============================================================================
+Omnibus:                      314.358   Durbin-Watson:                   1.065
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            11049.742
+Skew:                           3.354   Prob(JB):                         0.00
+Kurtosis:                      29.107   Cond. No.                         25.9
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+imhr_da | South | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.205
+Model:                            OLS   Adj. R-squared:                  0.194
+Method:                 Least Squares   F-statistic:                     8.376
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):           1.66e-07
+Time:                        15:56:24   Log-Likelihood:                -992.27
+No. Observations:                 365   AIC:                             1997.
+Df Residuals:                     359   BIC:                             2020.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      8.2699      1.384      5.976      0.000       5.557      10.982
+T              1.5244      1.119      1.362      0.173      -0.669       3.718
+L             -0.1128      2.255     -0.050      0.960      -4.532       4.306
+I(T ** 2)      4.9027      3.785      1.295      0.195      -2.516      12.321
+I(L ** 2)     -1.8655      1.874     -0.995      0.320      -5.539       1.808
+T:L            0.2710      1.984      0.137      0.891      -3.618       4.160
+==============================================================================
+Omnibus:                      252.917   Durbin-Watson:                   0.779
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             4397.890
+Skew:                           2.649   Prob(JB):                         0.00
+Kurtosis:                      19.159   Cond. No.                         22.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
+
+==========================================================================================
+imhr_da | West | main
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.085
+Model:                            OLS   Adj. R-squared:                  0.072
+Method:                 Least Squares   F-statistic:                     2.686
+Date:                Thu, 29 Oct 2026   Prob (F-statistic):             0.0212
+Time:                        15:56:24   Log-Likelihood:                -1110.3
+No. Observations:                 365   AIC:                             2233.
+Df Residuals:                     359   BIC:                             2256.
+Df Model:                           5                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      9.9912      0.648     15.429      0.000       8.722      11.260
+T             -4.3037      1.919     -2.243      0.025      -8.065      -0.543
+L              3.1028      2.073      1.497      0.134      -0.960       7.165
+I(T ** 2)     -4.2550      3.801     -1.120      0.263     -11.704       3.194
+I(L ** 2)     -3.2549      4.857     -0.670      0.503     -12.774       6.264
+T:L           12.7323      7.035      1.810      0.070      -1.057      26.521
+==============================================================================
+Omnibus:                      126.357   Durbin-Watson:                   0.988
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              669.997
+Skew:                           1.365   Prob(JB):                    3.25e-146
+Kurtosis:                       9.050   Cond. No.                         41.6
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
